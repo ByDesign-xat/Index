@@ -41,6 +41,7 @@ http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv-international/live_fullhd
 #EXTINF:-1 tvg-id="protvinternational.ro" tvg-name="Pro Tv International HD" tvg-logo="https://static.wixstatic.com/media/0e2b3e_165edd91a7cb447e8f0145366f8e3d75~mv2.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Pro Tv International HD
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv-international/live_hd?offsetSeconds=0
 #EXTINF:-1 tvg-id="protvinternational.ro" tvg-name="Pro Tv International SD" tvg-logo="https://static.wixstatic.com/media/0e2b3e_165edd91a7cb447e8f0145366f8e3d75~mv2.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Pro Tv International SD
+http://85.14.32.26:8800/udp/239.100.10.209:5000
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv-international/live_hq?offsetSeconds=0
 #EXTINF:-1 tvg-id="AntenaInternational.ro" tvg-logo="https://assets.antenaplay.ro/2023/04/13/82E0r0vDICUdf04h87WJ.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Antena International FHD
 
@@ -56,6 +57,7 @@ https://live77cdn2.antenaplay.ro/live2_aws4_sdi12/live2_aws4_sdi12_2600k.m3u8
 #EXTINF:-1 tvg-id="HappyChannel.ro" tvg-name="Happy Channel SD" tvg-logo="https://static.wixstatic.com/media/0e2b3e_48c251a70ff643419e17c9f2a1679778~mv2.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Happy Channel SD
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi12/live2_aws4_sdi12_1400k.m3u8
 #EXTINF:-1 tvg-id="proarena.ro" tvg-name="PRO Arena FHD" tvg-logo="https://cmero-ott-images-avod.ssl.cdn.cra.cz/rxn/q80/f608ec30-0903-4c29-8f1a-993774bc2341?default=a98e1d43-6160-4ef5-af4e-.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",PRO Arena FHD
+http://91.235.165.117:8001/play/a082/index.m3u8
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-prox/live_fullhd?offsetSeconds=0
 #EXTINF:-1 tvg-id="proarena.ro" tvg-name="PRO Arena HD" tvg-logo="https://cmero-ott-images-avod.ssl.cdn.cra.cz/rxn/q80/f608ec30-0903-4c29-8f1a-993774bc2341?default=a98e1d43-6160-4ef5-af4e-.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",PRO Arena HD
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-prox/live_hd?offsetSeconds=0
@@ -227,18 +229,19 @@ https://live77cdn2.antenaplay.ro/live2_sport07/live2_sport07.m3u8
 #EXTINF:-1 tvg-id="Formula1AntenaPlay.ro" tvg-name="Tenis Masa AntenaPlay" tvg-logo="https://assets.antenaplay.ro/2024/02/23/XUKfJwir4MxNeP4nHtG7.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Tenis Masa AntenaPlay
 https://live77cdn2.antenaplay.ro/live2_srt/live2_srt.m3u8
 #EXTINF:-1 tvg-id="VoyoEvents.ro" tvg-name="Voyo Sport 1" tvg-logo="https://cdn.aptoide.com/imgs/d/d/5/dd59c35107c2f9509547b60213f6ec59_icon.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Voyo Events 1
+http://89.45.22.5:8011/play/1/index.m3u8
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv-plus5/live_fullhd?offsetSeconds=0
 #EXTINF:-1 tvg-id="VoyoSport1.ro" tvg-name="Voyo Sport 1" tvg-logo="https://cdn.aptoide.com/imgs/d/d/5/dd59c35107c2f9509547b60213f6ec59_icon.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Voyo Events 2
+http://89.45.22.5:8011/play/a001/index.m3u8
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv-plus1/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-id="VoyoSport1.ro" tvg-name="Voyo Sport 1" tvg-logo="https://cdn.aptoide.com/imgs/d/d/5/dd59c35107c2f9509547b60213f6ec59_icon.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Voyo Events 3
-
-
+#EXTINF:-1 tvg-id="VoyoSport2.ro" tvg-name="Voyo Sport 2" tvg-logo="https://cdn.aptoide.com/imgs/d/d/5/dd59c35107c2f9509547b60213f6ec59_icon.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Voyo Events 3
+http://89.45.22.5:8011/play/a002/index.m3u8
 #EXTINF:-1 tvg-id="digisport1.ro" tvg-name="DIGI SPORT 1 FHD" tvg-logo="https://static.wixstatic.com/media/0e2b3e_82fb036b0744495997cdc491ac34b8a7~mv2.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",DIGI SPORT 1 FHD
 http://85.14.32.26:8800/udp/239.100.3.196:8888
 #EXTINF:-1 tvg-id="digisport1.ro" tvg-name="DIGI SPORT 1 HD" tvg-logo="https://static.wixstatic.com/media/0e2b3e_82fb036b0744495997cdc491ac34b8a7~mv2.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",DIGI SPORT 1 HD
 http://91.201.172.14:35005
 #EXTINF:-1 tvg-id="digisport1.ro" tvg-name="DIGI SPORT 1 SD" tvg-logo="https://static.wixstatic.com/media/0e2b3e_353a02b12dea4fdeb128d63b82f31938~mv2.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",DIGI SPORT 1 SD
-
+http://rhjv6opf.streamoras.top/iptv/YTDCNBRVBQ5ZGD/2523/index.m3u8
 #EXTINF:-1 tvg-id="digisport2.ro" tvg-name="DIGI SPORT 2 FHD" tvg-logo="https://static.wixstatic.com/media/0e2b3e_e3ffbe60d95749aba47c1610c735eaf0~mv2.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",DIGI SPORT 2 FHD
 http://85.14.32.26:8800/udp/239.100.3.197:8888
 #EXTINF:-1 tvg-id="digisport2.ro" tvg-name="DIGI SPORT 2 HD" tvg-logo="https://static.wixstatic.com/media/0e2b3e_e3ffbe60d95749aba47c1610c735eaf0~mv2.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",DIGI SPORT 2 HD
@@ -395,9 +398,10 @@ http://193.33.39.108:9014/play/a01e........http://193.33.39.108:9022/play/a00l
 http://91.235.165.117:8001/play/a01e/index.m3u8
 #EXTINF:-1 tvg-id="Tele7music.ro" tvg-name="Tele 7 Music" tvg-logo="https://tele7music.ro/wp-content/uploads/2022/11/logo-music7abc-alb-500-300x247.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Tele 7 Music
 https://live.tele7music.ro/hls/stream/index.m3u8
-
+#EXTINF:-1 tvg-id="" tvg-name="MOOZ Hits" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/1/1f/Mooz_Dance_%282013-.n.v.%29.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",MOOZ Dance
+http://91.235.165.117:8001/play/a07s/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="MOOZ Hits" tvg-logo="https://cdn.gamma.app/tfnglu66dwji8hw/11d5a6b134f849678f69c8d196e940df/original/mooz-hits.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",MOOZ Hits
-
+http://91.235.165.117:8001/play/a06g/index.m3u8
 #EXTINF:-1 tvg-id="Zecetv.ro" tvg-name="ZECE TV" tvg-logo="https://zecetv.ro/brand/logo-transparent.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",ZECE TV
 https://zecetv.ilink.ro:8088/hls/live.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="MTV DANCE FHD" tvg-logo="" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",MTV DANCE FHD
