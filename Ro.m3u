@@ -6,7 +6,8 @@ http://92.83.151.161:8808/play/a04m/index.m3u8
 #EXTINF:-1 tvg-id="protv.ro" tvg-name="Pro TV HD" tvg-logo="https://static.wixstatic.com/media/0e2b3e_bb6291ad6bc6441dafddbbe27a376a3c~mv2.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Pro TV HD
 
 #EXTINF:-1 tvg-id="protv.ro" tvg-name="Pro TV SD" tvg-logo="https://static.wixstatic.com/media/0e2b3e_970d6e6bb8bb46debe4a632426299a46~mv2.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Pro TV SD
-http://91.235.165.117:8001/play/a04v/index.m3u8
+https://stream1.colatvromania.com/live/protv/mono.m3u8
+https://live.colatvromania.com/primacomedy/mono.m3u8
 #EXTINF:-1 tvg-id="Antena1.ro" tvg-name="Antena 1 FHD" tvg-logo="https://assets.antenaplay.ro/2023/08/17/s7ORLTEcvXhoMzR9L22V.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Antena 1 FHD
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi01/live2_aws4_sdi01_5000k.m3u8
 #EXTINF:-1 tvg-id="Antena1.ro" tvg-name="Antena 1 HD" tvg-logo="https://assets.antenaplay.ro/2023/08/17/s7ORLTEcvXhoMzR9L22V.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Antena 1 HD
@@ -30,6 +31,7 @@ https://live77cdn2.antenaplay.ro/live2_aws4_sdi10/live2_aws4_sdi10_1400k.m3u8
 #EXTINF:-1 tvg-id="PROCINEMA.ro" tvg-name="Pro Cinema HD" tvg-logo="https://static.wixstatic.com/media/0e2b3e_3729f1f411814edcb85c6afc3407d093~mv2.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Pro Cinema HD
 
 #EXTINF:-1 tvg-id="PROCINEMA.ro" tvg-name="Pro Cinema SD" tvg-logo="https://static.wixstatic.com/media/0e2b3e_3729f1f411814edcb85c6afc3407d093~mv2.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Pro Cinema SD
+https://stream1.colatvromania.com/live/procinema/mono.m3u8
 http://91.235.165.117:8001/play/a025/index.m3u8
 #EXTINF:-1 tvg-id="protvinternational.ro" tvg-name="Pro Tv International FHD" tvg-logo="https://static.wixstatic.com/media/0e2b3e_165edd91a7cb447e8f0145366f8e3d75~mv2.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Pro Tv International FHD
 
@@ -54,12 +56,13 @@ https://live77cdn2.antenaplay.ro/live2_aws4_sdi12/live2_aws4_sdi12_1400k.m3u8
 #EXTINF:-1 tvg-id="proarena.ro" tvg-name="PRO Arena HD" tvg-logo="https://cmero-ott-images-avod.ssl.cdn.cra.cz/rxn/q80/f608ec30-0903-4c29-8f1a-993774bc2341?default=a98e1d43-6160-4ef5-af4e-.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",PRO Arena HD
 
 #EXTINF:-1 tvg-id="proarena.ro" tvg-name="PRO Arena SD" tvg-logo="https://cmero-ott-images-avod.ssl.cdn.cra.cz/rxn/q80/f608ec30-0903-4c29-8f1a-993774bc2341?default=a98e1d43-6160-4ef5-af4e-.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",PRO Arena SD
-
+https://stream1.colatvromania.com/live/proarena/mono.m3u8
 #EXTINF:-1 tvg-id="acasa.ro" tvg-name="Acasa TV FHD" tvg-logo="https://cmero-ott-images-avod.ssl.cdn.cra.cz/rxn/q80/b95fd533-04be-425e-9b58-62112b361559?default=a98e1d43-6160-4ef5-af4e-4bd9479900e2.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Acasa TV FHD
 
 #EXTINF:-1 tvg-id="acasa.ro" tvg-name="Acasa TV HD" tvg-logo="https://cmero-ott-images-avod.ssl.cdn.cra.cz/rxn/q80/b95fd533-04be-425e-9b58-62112b361559?default=a98e1d43-6160-4ef5-af4e-4bd9479900e2.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Acasa TV HD
 
 #EXTINF:-1 tvg-id="acasa.ro" tvg-name="Acasa TV SD" tvg-logo="https://cmero-ott-images-avod.ssl.cdn.cra.cz/rxn/q80/b95fd533-04be-425e-9b58-62112b361559?default=a98e1d43-6160-4ef5-af4e-4bd9479900e2.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Acasa TV SD
+https://stream1.colatvromania.com/live/acasatv/mono.m3u8
 http://91.235.165.117:8002/play/a024/index.m3u8
 #EXTINF:-1 tvg-id="acasagold.ro" tvg-name="ACASA GOLD FHD" tvg-logo="https://cmero-ott-images-avod.ssl.cdn.cra.cz/rxn/q80/4f1dc2ac-d2a8-44f1-93c9-d601c6c3f6d1?default=a98e1d43-6160-4ef5-af4e-4bd9479900e2.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Acasa Gold FHD
 
@@ -89,17 +92,17 @@ http://92.83.151.161:8808/play/a05i/index.m3u8
 #EXTINF:-1 tvg-id="primatv.ro" tvg-name="Prima TV HD" tvg-logo="" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Prima TV HD
 
 #EXTINF:-1 tvg-id="primatv.ro" tvg-name="Prima TV SD" tvg-logo="https://static.wixstatic.com/media/0e2b3e_99173f9c2d2440abba7c7e1edf9ef676~mv2.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Prima TV SD
-
+https://stream1.colatvromania.com/live/primatv/mono.m3u8
 #EXTINF:-1 tvg-id="primanews.ro" tvg-name="PRIMA NEWS FHD" tvg-logo="https://primanews.ro/assets/imgs/logo-primanews.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",PRIMA NEWS FHD
 http://91.235.165.117:8001/play/a05f/index.m3u8
 #EXTINF:-1 tvg-id="primanews.ro" tvg-name="PRIMA NEWS HD" tvg-logo="https://primanews.ro/assets/imgs/logo-primanews.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",PRIMA NEWS HD
 https://hls02ns.antenaplay.ro/hls/prima-news-hd/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="PRIMA COMEDY" tvg-logo="https://bmcmedia.org:2083/images/z0Jls3khql2x0Wmk_HIuLR2-XEaM32A8zEDQ6osA1QSoptCp52YT2EdJja5Sa2nK.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",PRIMA COMEDY
-
+#EXTINF:-1 tvg-id="" tvg-name="PRIMA COMEDY" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/c/c6/Prima_Comedy_%282022-.n.v.%29.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",PRIMA COMEDY
+https://stream1.colatvromania.com/live/primacomedy/mono.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="PRIMA FOOD&TRAVEL FHD" tvg-logo="" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",PRIMA FOOD&TRAVEL FHD
 
-#EXTINF:-1 tvg-id="" tvg-name="PRIMA HISTORY SD" tvg-logo="https://bmcmedia.org:2083/images/z0Jls3khql2x0Wmk_HIuLTvC2iaIX5E-nOOzGHucXkX1WkllBovw-O6YC3LuBEqQ.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",PRIMA HISTORY SD
-
+#EXTINF:-1 tvg-id="" tvg-name="PRIMA HISTORY SD" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/c/c7/Prima_History_%282023-.n.v.%29.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",PRIMA HISTORY SD
+http://178.76.68.60:8181/184/index.m3u8?token=test
 #EXTINF:-1 tvg-id="B1TV.ro" tvg-name="B1 TV FHD" tvg-logo="https://static.wixstatic.com/media/0e2b3e_2ef6b99b848d4cc7a5838ff9ff439ca4~mv2.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",B1 TV FHD
 
 #EXTINF:-1 tvg-id="B1TV.ro" tvg-name="B1 TV HD" tvg-logo="https://static.wixstatic.com/media/0e2b3e_2ef6b99b848d4cc7a5838ff9ff439ca4~mv2.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",B1 TV HD
@@ -111,21 +114,18 @@ https://tvr-1.lg.mncdn.com/tvr1/smil:tvr1.smil/chunklist_b5050000.m3u8
 #EXTINF:-1 tvg-id="tvr1.ro" tvg-name="TVR 1 HD" tvg-logo="https://static.wixstatic.com/media/0e2b3e_7a1688b813504882af9eaef97de810a1~mv2.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",TVR 1 HD
 https://tvr-1.lg.mncdn.com/tvr1/smil:tvr1.smil/chunklist_b3000000.m3u8
 #EXTINF:-1 tvg-id="tvr1.ro" tvg-name="TVR 1 SD" tvg-logo="https://static.wixstatic.com/media/0e2b3e_1bdec049f9ee46ceb238b73803b089bb~mv2.jpg" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",TVR 1 SD
-http://91.235.165.117:8001/play/a02l/index.m3u8
 https://tvr-1.lg.mncdn.com/tvr1/smil:tvr1.smil/chunklist_b1600000.m3u8
 #EXTINF:-1 tvg-id="tvr2.ro" tvg-name="TVR 2 FHD" tvg-logo="https://static.wixstatic.com/media/0e2b3e_38c08c769af94717a7c696f4be2abf54~mv2.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",TVR 2 FHD
 https://tvr-2.lg.mncdn.com/tvr2/smil:tvr2.smil/chunklist_b2250000.m3u8
 #EXTINF:-1 tvg-id="tvr2.ro" tvg-name="TVR 2 HD" tvg-logo="https://static.wixstatic.com/media/0e2b3e_38c08c769af94717a7c696f4be2abf54~mv2.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",TVR 2 HD
 https://tvr-2.lg.mncdn.com/tvr2/smil:tvr2.smil/chunklist_b1550000.m3u8
 #EXTINF:-1 tvg-id="tvr2.ro" tvg-name="TVR 2 SD" tvg-logo="https://static.wixstatic.com/media/0e2b3e_8e460c22e20840deaa593c5ee2b084a9~mv2.jpg" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",TVR 2 SD
-http://91.235.165.117:8001/play/a02m/index.m3u8
 https://tvr-2.lg.mncdn.com/tvr2/smil:tvr2.smil/chunklist_b1250000.m3u8
 #EXTINF:-1 tvg-id="tvr3.ro" tvg-name="TVR 3 FHD" tvg-logo="https://static.wixstatic.com/media/0e2b3e_17ab168185734b07b800411768824c58~mv2.jpg" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",TVR 3 FHD
 https://tvr-3.lg.mncdn.com/tvr3/smil:tvr3.smil/chunklist_b2300000.m3u8
 #EXTINF:-1 tvg-id="tvr3.ro" tvg-name="TVR 3 HD" tvg-logo="https://static.wixstatic.com/media/0e2b3e_17ab168185734b07b800411768824c58~mv2.jpg" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",TVR 3 HD
 https://tvr-3.lg.mncdn.com/tvr3/smil:tvr3.smil/chunklist_b1600000.m3u8
 #EXTINF:-1 tvg-id="tvr3.ro" tvg-name="TVR 3 SD" tvg-logo="https://static.wixstatic.com/media/0e2b3e_17ab168185734b07b800411768824c58~mv2.jpg" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",TVR 3 SD
-http://91.235.165.117:8001/play/a02n/index.m3u8
 https://tvr-3.lg.mncdn.com/tvr3/smil:tvr3.smil/chunklist_b1300000.m3u8
 #EXTINF:-1 tvg-id="tvrinternational.ro" tvg-name="TVR International FHD" tvg-logo="https://static.wixstatic.com/media/0e2b3e_f6565b5b0042478f8edf87972d29c73d~mv2.jpg" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",TVR International FHD
 https://tvr-international.lg.mncdn.com/tvrinternational/smil:tvrinternational.smil/chunklist_b3750000.m3u8
@@ -225,20 +225,22 @@ http://92.83.151.161:8808/play/a041/index.m3u8
 #EXTINF:-1 tvg-id="digisport1.ro" tvg-name="DIGI SPORT 1 HD" tvg-logo="https://static.wixstatic.com/media/0e2b3e_82fb036b0744495997cdc491ac34b8a7~mv2.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",DIGI SPORT 1 HD
 
 #EXTINF:-1 tvg-id="digisport1.ro" tvg-name="DIGI SPORT 1 SD" tvg-logo="https://static.wixstatic.com/media/0e2b3e_353a02b12dea4fdeb128d63b82f31938~mv2.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",DIGI SPORT 1 SD
-http://rhjv6opf.streamoras.top/iptv/YTDCNBRVBQ5ZGD/2523/index.m3u8
+https://stream1.colatvromania.com/live/digisport1/mono.m3u8
 #EXTINF:-1 tvg-id="digisport2.ro" tvg-name="DIGI SPORT 2 FHD" tvg-logo="https://static.wixstatic.com/media/0e2b3e_e3ffbe60d95749aba47c1610c735eaf0~mv2.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",DIGI SPORT 2 FHD
 http://92.83.151.161:8808/play/a046/index.m3u8
 #EXTINF:-1 tvg-id="digisport2.ro" tvg-name="DIGI SPORT 2 HD" tvg-logo="https://static.wixstatic.com/media/0e2b3e_e3ffbe60d95749aba47c1610c735eaf0~mv2.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",DIGI SPORT 2 HD
 
 #EXTINF:-1 tvg-id="digisport2.ro" tvg-name="DIGI SPORT 2 SD" tvg-logo="https://static.wixstatic.com/media/0e2b3e_f94ad20ec697442fbc4d5c4c437e61c7~mv2.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",DIGI SPORT 2 SD
-
+https://stream1.colatvromania.com/live/digisport2/mono.m3u8
 #EXTINF:-1 tvg-id="digisport3.ro" tvg-name="DIGI SPORT 3 FHD" tvg-logo="https://static.wixstatic.com/media/0e2b3e_9038acb21c03440fb732577f67f401f8~mv2.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",DIGI SPORT 3 FHD
 http://92.83.151.161:8808/play/a048/index.m3u8
 #EXTINF:-1 tvg-id="digisport3.ro" tvg-name="DIGI SPORT 3 HD" tvg-logo="https://static.wixstatic.com/media/0e2b3e_9038acb21c03440fb732577f67f401f8~mv2.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",DIGI SPORT 3 HD
 
 #EXTINF:-1 tvg-id="digisport3.ro" tvg-name="DIGI SPORT 3 SD" tvg-logo="https://static.wixstatic.com/media/0e2b3e_6b6f4d2d431e4ce1881f65c308270c09~mv2.jpg" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",DIGI SPORT 3 SD
+https://stream1.colatvromania.com/live/digisport3/mono.m3u8
 http://178.76.68.60:8181/230/index.m3u8?token=test
 #EXTINF:-1 tvg-id="digisport4.ro" tvg-name="DIGI SPORT 4 FHD" tvg-logo="https://static.wixstatic.com/media/0e2b3e_1dc1050622f0426ea5142ad40d9c1ca6~mv2.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",DIGI SPORT 4 FHD
+https://stream1.colatvromania.com/live/digisport4/mono.m3u8
 http://92.83.151.161:8808/play/a04d/index.m3u8
 #EXTINF:-1 tvg-id="digisport4.ro" tvg-name="DIGI SPORT 4 HD" tvg-logo="https://static.wixstatic.com/media/0e2b3e_1dc1050622f0426ea5142ad40d9c1ca6~mv2.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",DIGI SPORT 4 HD
 
@@ -289,10 +291,12 @@ https://rundle.tv/proxy5.php?src=https://pulse1.sanseny001.shop/puk5/usergen0grn
 #EXTINF:-1 tvg-id="Eurosport1.ro" tvg-name="Eurosport 1 FHD" tvg-logo="https://static.wixstatic.com/media/0e2b3e_2951ff6091b34c60b4ce1c951be65ac6~mv2.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Eurosport 1 FHD
 http://92.83.151.161:8808/play/a04w/index.m3u8
 #EXTINF:-1 tvg-id="Eurosport1.ro" tvg-name="Eurosport 1 SD" tvg-logo="https://static.wixstatic.com/media/0e2b3e_2951ff6091b34c60b4ce1c951be65ac6~mv2.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Eurosport 1 SD
+https://stream1.colatvromania.com/live/eurosport/mono.m3u8
 http://178.76.68.60:8181/278/index.m3u8?token=test
 #EXTINF:-1 tvg-id="Eurosport2.ro" tvg-name="Eurosport 2 FHD" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/0/03/Eurosport_2_HD_%282011-2015%29.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Eurosport 2 FHD
 http://92.83.151.161:8808/play/a04x/index.m3u8
 #EXTINF:-1 tvg-id="Eurosport2.ro" tvg-name="Eurosport 2 SD" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/5/52/Eurosport_2_%282011-2015%29.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Eurosport 2 SD
+https://stream1.colatvromania.com/live/eurosport2/mono.m3u8
 http://178.76.68.60:8181/279/index.m3u8?token=test
 #EXTINF:-1 tvg-id="AntenaSport.ro" tvg-name="AntenaSport" tvg-logo="https://assets.antenaplay.ro/2024/01/19/mwwUJ1mM52o5p6Wx3H5Z.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",AntenaSport
 https://stream1.antenaplay.ro/as/AS.ro/playlist.m3u8
@@ -333,6 +337,7 @@ https://hls02ns.antenaplay.ro/hls/taraf-tv-sd/index.m3u8
 #EXTINF:-1 tvg-id="BalcanMusicTV.ro" tvg-name="Balcan Music TV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/ac/Balcan_Music_TV_osb.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Balcan Music
 https://virtualtv.ddns.net/restream/balcanmusic/index.m3u8
 https://rundle.tv/proxy5.php?src=https://arwen1.panaka001.cfd/balkmus/usergenko4x0g.m3u8
+
 #EXTINF:-1 tvg-id="ImpactTVManele.ro" tvg-logo="https://i.ibb.co/d0ZBx1Qy/FHHIM3r.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Impact TV Manele
 https://online.tvimpact.live/hls/impact_tv.m3u8
 #EXTINF:-1 tvg-id="ImpactTVDance.ro" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d8/Impact-tv-dance.ro.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Impact TV Dance
@@ -512,13 +517,16 @@ https://nosignal1.antenaplay.ro/hls/dzi-int-hd/index.m3u8
 #EXTINF:-1 tvg-id="amc.ro" tvg-name="AMC FHD" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/a/a3/AMC_%282016-2019%29.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",AMC FHD
 http://92.83.151.161:8808/play/a06k/index.m3u8
 #EXTINF:-1 tvg-id="amc.ro" tvg-name="AMC SD" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/a/a3/AMC_%282016-2019%29.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",AMC SD
+https://stream1.colatvromania.com/live/amc/mono.m3u8
 http://91.235.165.117:8002/play/a008/index.m3u8
+#EXTINF:-1 tvg-id="Cinemaraton.ro" tvg-name="Cinemaraton" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/ff/Cinemaraton_premiera_3.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Cinemaraton
+https://stream1.colatvromania.com/live/cinemaraton/mono.m3u8
 #EXTINF:-1 tvg-id="CinemaratonPlus.ro" tvg-name="Cinemaraton Plus FHD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/ec/Cinemaraton_Plus.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Cinemaraton Plus FHD
 
 #EXTINF:-1 tvg-id="CinemaratonPlus.ro" tvg-name="Cinemaraton Plus HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/ec/Cinemaraton_Plus.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Cinemaraton Plus HD
 https://hls02ns.antenaplay.ro/hls/cinemaraton-plus-hd/index.m3u8
 #EXTINF:-1 tvg-id="CinemaratonPlus.ro" tvg-name="Cinemaraton Plus SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/ec/Cinemaraton_Plus.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Cinemaraton Plus SD
-
+https://stream1.colatvromania.com/live/cinemaratonplus/mono.m3u8
 #EXTINF:-1 tvg-id="epicdrama.ro" tvg-name="EPIC DRAMA FHD" tvg-logo="" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",EPIC DRAMA FHD
 
 #EXTINF:-1 tvg-id="" tvg-name="EPIC DRAMA SD" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/2/23/Viasat_Epic_Drama_%282026-.n.v.%29.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",EPIC DRAMA SD
@@ -570,8 +578,8 @@ http://92.83.151.161:8808/play/a049/index.m3u8
 http://92.83.151.161:8808/play/a053/index.m3u8
 #EXTINF:-1 tvg-id="axnspin.ro" tvg-name="AXN Spin SD" tvg-logo="http://vsvgroup.co.uk/wp-content/uploads/2019/12/AXN_Spin-e1577020762883.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",AXN Spin SD
 http://92.83.151.161:8808/play/a04a/index.m3u8
-#EXTINF:-1 tvg-id="FilmMania.ro" tvg-name="FILM MANIA FHD" tvg-logo="https://bmcmedia.org:2083/images/z0Jls3khql2x0Wmk_HIuLcsA686E8tCwokTCS7EPpxDWzV4F7DA6-wz0IHQlMksW.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",FILM MANIA FHD
-
+#EXTINF:-1 tvg-id="FilmMania.ro" tvg-name="FILM MANIA" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/b/be/Film_Mania_%282012-.n.v.%29.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",FILM MANIA
+https://stream1.colatvromania.com/live/filmmania/mono.m3u8
 #EXTINF:-1 tvg-id="WarnerTV.ro" tvg-name="WARNER TV" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",WARNER TV
 http://91.235.165.117:8001/play/a08h/index.m3u8
 #EXTINF:-1 tvg-id="FilmBox.ro" tvg-name="FILMBOX+ one" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/0/01/Filmbox%2B_One_%282026-.n.v.%29.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",FILMBOX+ one
@@ -601,14 +609,16 @@ https://hls02ns.antenaplay.ro/hls/bollywood-sd/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="HBO FHD" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/6/64/HBO_%282016-.n.v.%29.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",HBO FHD
 http://91.235.165.117:8002/play/a08z/index.m3u8
 #EXTINF:-1 tvg-id="hbo.ro" tvg-name="HBO SD" tvg-logo="" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",HBO SD
-
+https://stream1.colatvromania.com/live/hbo/mono.m3u8
 #EXTINF:-1 tvg-id="hbo2.ro" tvg-name="HBO 2 FHD" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/f/f6/HBO_2_%282016-.n.v.%29.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",HBO 2 FHD
 http://92.83.151.161:8808/play/a04f/index.m3u8
 #EXTINF:-1 tvg-id="hbo2.ro" tvg-name="HBO 2 SD" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/f/f6/HBO_2_%282016-.n.v.%29.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",HBO 2 SD
-
+http://82.27.0.36/stream.php?id=hbo2
 #EXTINF:-1 tvg-id="hbo2.ro" tvg-name="HBO 3 FHD" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/a/a4/HBO_3_%282016-.n.v.%29.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",HBO 3 FHD
 http://92.83.151.161:8808/play/a04b/index.m3u8
 http://91.235.165.117:8002/play/a08m/index.m3u8
+#EXTINF:-1 tvg-id="hbo2.ro" tvg-name="HBO 3" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/a/a4/HBO_3_%282016-.n.v.%29.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",HBO 3
+https://stream1.colatvromania.com/live/hbo3/mono.m3u8
 
 .........................................................................................................
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="🌎" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",▁ ▂ ▄ ▅ ▆🌎 CANALE DOCUMENTARE 🌎▆ ▅ ▄ ▂ ▁
@@ -618,7 +628,7 @@ http://91.235.165.117:8002/play/a08x/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannel.ro" tvg-name="DISCOVERY CHANNEL FHD" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/6/69/Discovery_%282019-.n.v.%2C_belo%29.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",DISCOVERY CHANNEL FHD
 http://91.235.165.117:8002/play/a08q/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannel.ro" tvg-name="DISCOVERY CHANNEL SD" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/6/69/Discovery_%282019-.n.v.%2C_belo%29.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",DISCOVERY CHANNEL SD
-
+https://stream1.colatvromania.com/live/discovery/mono.m3u8
 #EXTINF:-1 tvg-id="discoveryid.ro" tvg-name="Discovery ID Xtra FHD" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/b/b1/Investigation_Discovery_%282020-.n.v.%29.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Discovery ID Xtra FHD
 http://91.235.165.117:8002/play/a08r/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Discovery ID Xtra SD" tvg-logo="" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Discovery ID Xtra SD
@@ -661,11 +671,11 @@ http://92.83.151.161:8808/play/a042/index.m3u8
 http://92.83.151.161:8808/play/a04z/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Viasat History 4K" tvg-logo="" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Viasat History 4K (UHD)
 
-#EXTINF:-1 tvg-id="historychannel.ro" tvg-name="History FHD" tvg-logo="" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",History FHD
+#EXTINF:-1 tvg-id="historychannel.ro" tvg-name="History FHD" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/8/8b/History_%282021-.n.v.%29.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",History FHD
 http://92.83.151.161:8808/play/a04y/index.m3u8
 http://91.235.165.117:8002/play/a08s/index.m3u8
 #EXTINF:-1 tvg-id="historychannel.ro" tvg-name="History SD" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/8/8b/History_%282021-.n.v.%29.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",History SD
-
+https://stream1.colatvromania.com/live/history/mono.m3u8
 #EXTINF:-1 tvg-id="fishinghunting.ro" tvg-name="Fishing and Hunting SD" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/1/17/The_Fishing_%26_Hunting_Channel_%282025-.n.v.%29.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Fishing and Hunting SD
 http://91.235.165.117:8002/play/a086/index.m3u8
 #EXTINF:-1 tvg-id="CrimeInvestigation.ro" tvg-name="Crime & Investigation SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/9c/Crime_and_Investigation_Canada_TV_logo.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Crime & Investigation SD
@@ -704,16 +714,14 @@ http://92.83.151.161:8808/play/a06j/index.m3u8
 
 #EXTINF:-1 tvg-id="digianimalworld.ro" tvg-name="Digi Animal World FHD" tvg-logo="" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Digi Animal World FHD
 
-#EXTINF:-1 tvg-id="digiworld.ro" tvg-name="DIGI WORLD FHD" tvg-logo="" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",DIGI WORLD FHD
-
+#EXTINF:-1 tvg-id="digiworld.ro" tvg-name="DIGI WORLD" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/1/18/Digi_World_%282012-.n.v.%29.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",DIGI WORLD
+https://stream1.colatvromania.com/live/digiworld/mono.m3u8
 #EXTINF:-1 tvg-id="digianimalworld.ro" tvg-name="Digi Animal World SD" tvg-logo="" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Digi Animal World SD
-
-#EXTINF:-1 tvg-id="digiworld.ro" tvg-name="Digi World SD" tvg-logo="" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Digi World SD
 
 #EXTINF:-1 tvg-id="digilife.ro" tvg-name="DIGI Life FHD" tvg-logo="" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",DIGI Life FHD
 
-#EXTINF:-1 tvg-id="digilife.ro" tvg-name="Digi Life SD" tvg-logo="" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Digi Life SD
-
+#EXTINF:-1 tvg-id="digilife.ro" tvg-name="Digi Life SD" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/a/a0/Digi_Life_%282012-.n.v.%29.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Digi Life SD
+https://stream1.colatvromania.com/live/digilife/mono.m3u8
 #EXTINF:-1 tvg-id="travelxp.ro" tvg-name="Travel MIX" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/65/Travel_Mix.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Travel FHD
 http://91.235.165.117:8001/play/a08d/index.m3u8
 #EXTINF:-1 tvg-id="travelmix.ro" tvg-name="TRAVEL MIX" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/4/4b/Travel_Mix_%282011-.n.v.%29.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",TRAVEL MIX
@@ -843,6 +851,7 @@ https://hls01ns.antenaplay.ro/hls/moldova-tv-sd/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="MOLDOVA 2 SD" tvg-logo="" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",MOLDOVA 2 SD
 
 #EXTINF:-1 tvg-id="Exploris.ro" tvg-name="Exploris" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/9/92/Exploris_%282021-.n.v.%29.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Exploris
+https://stream1.colatvromania.com/live/exploris/mono.m3u8
 http://91.235.165.117:8002/play/a091/index.m3u8
 #EXTINF:-1 tvg-id="AngelusTV.ro" tvg-name="Angelus TV" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/d/df/Angelus_TV_%282021-.n.v.%29.png" tvg-country="RO" group-title="「🇷🇴✦⭐ROMANIA TV⭐✦🇷🇴」",Angelus TV
 http://91.235.165.117:8001/play/a095/index.m3u8
